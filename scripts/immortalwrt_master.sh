@@ -239,5 +239,3 @@ if [ -f "$BUILD_PATH" ]; then
   echo "🚀 正在执行 daeuniverse_honk.sh..."
   bash "$BUILD_PATH"
 fi
-
-sed -i 's/honk/Honk/g' package/dae-packages/luci-app-honk/root/usr/share/luci/menu.d/luci-app-honk.json
